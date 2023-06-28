@@ -5,9 +5,13 @@
    * Option 2: Git Submodule
 
      Add the library as a git submodule by executing the following command:
-     ```git submodule add git@github.com:Rayzeq/libpanel.git ./libs/libpanel/```
+     ```bash
+     git submodule add git@github.com:Rayzeq/libpanel.git ./libs/libpanel/
+     ```
 2. Update your build system to include libpanel. If you are using `gnome-extensions pack`, ensure that you add `--extra-source=libs` to your build system command, if it's not already present.
 3. If you have added libpanel as a git submodule, include the following command in your build system to remove unused files from the compiled extension:
-   ```zip -d path_to_your_compiled_extension.zip "./libs/libpanel/.git" "./libs/libpanel/org.gnome.shell.extensions.libpanel.gschema.xml"```
+   ```bash
+   zip -d path_to_your_compiled_extension.zip "./libs/libpanel/.git" "./libs/libpanel/org.gnome.shell.extensions.libpanel.gschema.xml"
+   ```
 
 That's it! You have successfully added libpanel to your extension, you can now use it.
