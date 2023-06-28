@@ -1,1 +1,1 @@
-Welcome to the libpanel wiki!
+Welcome to the libpanel wiki !
