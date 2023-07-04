@@ -14,4 +14,7 @@
    zip -d path_to_your_compiled_extension.zip "./libs/libpanel/.git" "./libs/libpanel/org.gnome.shell.extensions.libpanel.gschema.xml"
    ```
 
-That's it! You have successfully added libpanel to your extension, you can now use it.
+That's it! You have successfully added libpanel to your extension, you can now use it. You can import libpanel objects just like this:
+```js
+const { LibPanel, Panel } = Self.imports.libs.libpanel.main;
+```

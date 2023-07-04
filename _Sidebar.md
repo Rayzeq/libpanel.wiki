@@ -6,10 +6,10 @@
 
 ## API
 
-[main](API_main)
+[main](main)
 
-[utils](API_utils)
+[utils](utils)
 
-[patcher](API_patcher)
+[patcher](patcher)
 
-[Patchs](API_Patchs)
+[Patchs](Patchs)

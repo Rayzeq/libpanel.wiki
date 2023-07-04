@@ -1,6 +1,3 @@
-main
-====
-
 This is the main file of libpanel and serves as the entry point for interacting with the library. Other files contain utility functions and classes that can be imported by your extension.
 
 `LibPanel`
