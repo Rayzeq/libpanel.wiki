@@ -4,6 +4,8 @@
 
 [Installation](Installation)
 
+[Example](Example)
+
 ## API
 
 [main](main)
