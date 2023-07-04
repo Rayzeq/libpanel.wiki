@@ -1,4 +1,4 @@
-1. Install libpanel in the desired location within your source tree. In the following instructions, it is assumed that libpanel is installed in `./libs/libpanel/`. However, you can choose any location you prefer.
+1. Install libpanel in the desired location within your source tree. In the following instructions, it is assumed that you'll install libpanel in `./libs/libpanel/`. However, you can choose any location you prefer.
    * Option 1: Manual Copying
 
      Manually copy the files to the `./libs/libpanel/` directory. If you choose this option, make sure to delete the `org.gnome.shell.extensions.libpanel.gschema.xml` file, as it is already compiled.
