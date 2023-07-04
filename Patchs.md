@@ -1,4 +1,4 @@
-When enabled, (_**only**_ when enabled) libpanel will patch a number of things. This is the list of them.
+When enabled (_**only**_ when enabled), libpanel will patch a number of things. This is the list of them.
 
 `DND._Draggable`
 ----------------
@@ -10,4 +10,4 @@ When enabled, (_**only**_ when enabled) libpanel will patch a number of things. 
 `GObject.Object`
 ----------------
 
-[`utils`](utils)`.`[`add_named_connections`](utils#add_named_connectionspatcher-patcherpatcher-object) is called on this class.
+[`utils.add_named_connections`](utils#add_named_connectionspatcher-patcherpatcher-object) is called on this class.
