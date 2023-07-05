@@ -20,7 +20,8 @@ Indicates whether libpanel is currently enabled. This property is read-only.
 #### `enable()`
 
 Enables libpanel, replacing the quick settings menu with the panel grid provided by libpanel. Every enable call must be paired with a corresponding disable call within the same extension.
-IMPORTANT: Before using any objects from libpanel, you MUST enable it.
+
+**IMPORTANT**: Before using any objects from libpanel, you MUST enable it.
 
 #### `disable()`
 
@@ -42,7 +43,7 @@ Removes a panel from the grid.
 `Panel(name: string, nColumns: number = 2)`
 -------------------------------------------
 
-Represents a panel similar to the quick settings panel. The name must be unique within each extension. All methods available on this class are also backported to the gnome panel.
+A panel just like the quick settings panel. The name must be unique within each extension. All methods available on this class are also backported to the gnome panel.
 
 #### `getItems() -> Clutter.Actor[]`
 
@@ -50,16 +51,16 @@ Returns an array containing all the items present in the panel.
 
 #### `addItem(item: Clutter.Actor, colSpan: number = 1)`
 
-Adds a new item to the panel with the specified column span. If your item has a popup menu, it should be accessible as `item.menu`, which is automatically set by `QuickSettingsItem` when inheriting from it or any of its descendants.
+Adds a new item to the panel with the specified column span.
 
 #### `removeItem(item: Clutter.Actor)`
 
-Removes an item from the panel. This method _**must**_ be called when removing an item without destroying it.
+Removes an item from the panel. This method _**must**_ be called when removing an item, even if you destroy it.
 
 #### `getColumnSpan(item: Clutter.Actor) -> number`
 
-Retrieves the column span of an item. Calling this method when `item` is not a child of the panel will result in an error.
+Get the column span of an item. Calling this method when `item` is not a child of the panel is an error.
 
 #### `setColumnSpan(item: Clutter.Actor, colSpan: number)`
 
-Sets the column span of an item. Calling this method when `item` is not a child of the panel will result in an error.
+Set the column span of an item. Calling this method when `item` is not a child of the panel is an error.

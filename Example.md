@@ -1,4 +1,4 @@
-Here's a basic example of an extension using libpanel:
+Here's a basic extension using libpanel:
 ```js
 const { QuickToggle } = imports.ui.quickSettings;
 const ExtensionUtils = imports.misc.extensionUtils;
@@ -10,18 +10,20 @@ class Extension {
 
     enable() {
         LibPanel.enable();
-        const panel = new Panel("example-panel", 2);
+        this.panel = new Panel("example-panel");
 
         const button1 = new QuickToggle({ title: "Example" });
         const button2 = new QuickToggle({ title: "Second row" });
-        panel.addItem(button1);
-        panel.addItem(button2);
+        this.panel.addItem(button1);
+        this.panel.addItem(button2);
 
-        LibPanel.addPanel(panel);
+        LibPanel.addPanel(this.panel);
     }
 
     disable() {
-    	// This will destroy the created panel as long as it's in the grid
+        // We need to manually destroy the panel because `LibPanel.disable()` may not actually disable libpanel
+        // if there is still extensions using it.
+    	this.panel.destroy();
         LibPanel.disable();
     }
 }

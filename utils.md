@@ -3,12 +3,12 @@ This file contains utility functions used by libpanel, but you can also use them
 
 #### `split(string: string, sep: string, maxsplit: number) -> string[]`
 
-This function behaves like Python's `str.split`.
+Implementation of Python's [`str.split`](https://docs.python.org/3/library/stdtypes.html?highlight=str%20split#str.split).
 
 
 #### `rsplit(string: string, sep: string, maxsplit: number) -> string[]`
 
-This function behaves like Python's `str.rsplit`.
+Implementation of Python's [`str.rsplit`](https://docs.python.org/3/library/stdtypes.html?highlight=str%20split#str.rsplit).
 
 
 #### `array_remove(array: object[], item: object) -> bool`

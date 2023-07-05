@@ -2,7 +2,7 @@
 
 `libpanel` is a library designed for gnome shell extensions, enabling them to add new panels to the quick settings menu. Those panels can be dragged around by the user to move them wherever they want.
 
-The documentation for the API is on this wiki. You can also find [here](https://github.com/Rayzeq/libpanel/blob/071844467ce08df11d2fdd0e7dde483a20dbd76b/README.md) an older, raw, documentation of a lot of internal objects used in libpanel.
+The documentation for the API is on this wiki. You can also find [here](https://github.com/Rayzeq/libpanel/blob/071844467ce08df11d2fdd0e7dde483a20dbd76b/README.md) an old raw documentation of many internal objects used in libpanel.
 
 ## Compatibility
 

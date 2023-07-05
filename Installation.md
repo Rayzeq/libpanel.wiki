@@ -1,4 +1,6 @@
-1. Install libpanel in the desired location within your source tree. In the following instructions, it is assumed that you'll install libpanel in `./libs/libpanel/`. However, you can choose any location you prefer.
+In the following instructions, it is assumed that you'll install libpanel in `./libs/libpanel/`. However, you can choose any location you prefer.
+
+1. Install libpanel in the desired location within your source tree.
    * Option 1: Manual Copying
 
      Manually copy the files to the `./libs/libpanel/` directory. If you choose this option, make sure to delete the `org.gnome.shell.extensions.libpanel.gschema.xml` file, as it is already compiled.
@@ -14,7 +16,4 @@
    zip -d path_to_your_compiled_extension.zip "./libs/libpanel/.git" "./libs/libpanel/org.gnome.shell.extensions.libpanel.gschema.xml"
    ```
 
-That's it! You have successfully added libpanel to your extension, you can now use it. You can import libpanel objects just like this:
-```js
-const { LibPanel, Panel } = Self.imports.libs.libpanel.main;
-```
+That's it! You have successfully added libpanel to your extension, you can now use it.
